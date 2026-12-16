@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beyond Rolexa: Learn, Test, Live</title>
+  <meta name="description" content="A school for those who cannot get to one, and a safe place to try cooking, tailoring and first aid before real life.">
+  <meta name="theme-color" content="#09100c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#how">Skip to content</a>
+
+<!-- NAVIGATION -->
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top">BEYOND ROLE<i>X</i>A</a>
+  <div class="nav-links">
+    <a href="#how">How it works</a>
+    <a href="#video">Video</a>
+    <a href="#experience">The game</a>
+    <a href="#questions">Questions</a>
+  </div>
+</nav>
+
+<!-- 1. LOGO FIRST, THEN THE NAME UNDER IT -->
+<header class="intro" id="top">
+  <canvas id="flow" aria-hidden="true"></canvas>
+
+  <div class="intro-inner">
+    <div class="logo" id="logo">
+      <div class="rings" aria-hidden="true"><span class="ring"></span><span class="ring"></span><span class="ring"></span></div>
+      <img id="logoImg" src="logo.jpg" alt="Beyond Rolexa logo: a green VR headset surrounded by circuit lines and leaves">
+    </div>
+
+    <h1 class="name" id="name" aria-label="Beyond Rolexa"></h1>
+    <span class="name-line" aria-hidden="true"></span>
+
+    <p class="motto fade">Learn, Test, Live</p>
+    <p class="lead fade">A school for those who cannot get to one, and a safe place to try cooking, tailoring and first aid.</p>
+
+    <div class="row center fade">
+      <a class="btn" href="#video">Watch the video</a>
+      <button id="replay" class="ghost" type="button">Replay intro</button>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#how" aria-label="Scroll to how it works">&#8595;</a>
+</header>
+
+<main>
+  <!-- 2. HOW IT WORKS -->
+  <section id="how">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Learn. Test. Live.</h2>
+      <p class="lead">Read a short lesson, face a real-life problem against the clock, then see exactly what you got right and what could hurt someone.</p>
+
+      <div class="grid steps">
+        <article class="card step reveal">
+          <span class="num">01</span>
+          <h3>Learn</h3>
+          <p>A short lesson in plain words: what to do, in which order, and why.</p>
+        </article>
+        <article class="card step reveal">
+          <span class="num">02</span>
+          <h3>Test</h3>
+          <p>The lesson disappears and a real-life problem starts. You must act safely, and the clock is running.</p>
+        </article>
+        <article class="card step reveal">
+          <span class="num">03</span>
+          <h3>Live</h3>
+          <p>Get a score for safety, time and order, plus tips. Repeat in Crisis mode until it feels calm.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. VIDEO PANEL -->
+  <section id="video">
+    <div class="wrap">
+      <p class="eyebrow">Video</p>
+      <h2>Show the game in action</h2>
+      <p class="lead">Add your own video here: upload a file, drop it on the screen, or paste a YouTube, Vimeo or .mp4 link.</p>
+
+      <div class="video-panel reveal">
+        <div class="screen" id="screen">
+          <div class="screen-empty" id="screenEmpty">
+            <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20L46 32L26 44Z" fill="currentColor"/></svg>
+            <p><b><video src="../Videos/video5264938307787204985.mp4" muted loop autoplay playsinline></video></b><br></p>
+          </div>
+        </div>
+
+        <div class="video-tools"
+          <label class="btn file-btn">
+            <input type="file" id="videoFile" accept="video/*" hidden>
+          </label>
+          <form id="videoForm" class="url-form">
+            <input id="videoUrl" type="text" inputmode="url" placeholder="Paste a YouTube, Vimeo or .mp4 link" aria-label="Video link">
+            <button type="submit">Load link</button>
+          </form>
+          <button id="videoClear" class="ghost" type="button">Remove</button>
+          <button id="shareBtn" class="ghost" type="button">Share this page</button>
+        </div>
+        <p id="videoMsg" class="note" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ABOUT THE GAME -->
+  <section id="experience">
+    <div class="wrap">
+      <p class="eyebrow">The game</p>
+      <h2 class="big">Tired of just theory? Experience <i>real practice</i> without fear or waste!</h2>
+      <p class="lead wide">Learning a skill in the real world, but afraid of making mistakes? Lacking the right tools or ingredients, or simply don't want to waste them? Step into Beyond Rolexa — test every step in a realistic, risk-free virtual environment. Beat the clock, make real decisions, and feel everything in your own hands!</p>
+
+      <ul class="probe-list">
+        <li class="reveal"><span>01</span>Do you have knowledge?</li>
+        <li class="reveal"><span>02</span>Have you studied the theory well?</li>
+        <li class="reveal"><span>03</span>Have you ever tested what you have learned?</li>
+        <li class="reveal"><span>04</span>Do you want to try it?</li>
+        <li class="reveal"><span>05</span>Do you want to feel that people's lives are in your hands?</li>
+      </ul>
+
+      <div class="row center">
+        <a class="btn" href="#video">Watch the video</a>
+        <a class="btn line" href="#questions">Ask a question</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. QUESTIONS -->
+  <section id="questions" class="alt">
+    <div class="wrap narrow">
+      <p class="eyebrow">Questions</p>
+      <h2>Questions about the game</h2>
+      <p class="lead">Search the list, or type your own question and get the closest answer.</p>
+
+      <input id="faqSearch" type="search" placeholder="Search questions..." aria-label="Search questions">
+      <div id="faqList"></div>
+      <p id="faqEmpty" class="note" hidden>No question matches that search.</p>
+
+      <form id="askForm" class="card ask reveal">
+        <label class="label" for="question">Ask your own question</label>
+        <div class="row">
+          <input id="question" type="text" placeholder="For example: do I need a headset?">
+          <button class="btn" type="submit">Ask</button>
+        </div>
+        <div class="chips" id="askChips"></div>
+        <p id="reply" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="brand">BEYOND ROLE<i>X</i>A</p>
+  <p>Learn, Test, Live. This is a practice tool, not a certificate. In a real emergency call your local emergency number.</p>
+  <p class="small">&copy; <span id="year"></span> Beyond Rolexa</p>
+</footer>
+
+<button id="toTop" class="to-top" type="button" aria-label="Back to top">&#8593;</button>
+
+<script src="app.js"></script>
+</body>
+</html>
